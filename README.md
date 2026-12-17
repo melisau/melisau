@@ -56,8 +56,8 @@ Hi there. I’m a Computer Engineering graduate from Manisa Celal Bayar Universi
 | :--- | :--- | :--- |
 | **Atatürk Digital Archive** | Shopify, Liquid, JS, Metafields | A large-scale digital archive featuring multi-filter galleries, PDF viewing, light/dark mode, and interactive content sections. |
 | **Budget Buddy** | Next.js, Supabase, PostgreSQL, Tailwind | Personal and family finance tracker with RBAC, secure receipt uploads, CSV export, and AI-assisted financial explanations. |
-| **Scraply** | React, Supabase, Web Crypto API, RLS | A Pinterest-inspired bullet journal utilizing client-side AES-256-GCM browser encryption and password wrapping keys. |
-| **Liora** | React, FastAPI, PostgreSQL, Railway | Digital invitation platform with guest RSVP, shared event photo galleries, and an isolated administrative dashboard API. |
+| **Scraply** | Next.js, Flutter, Supabase, Web Crypto API, RLS | A Pinterest-inspired bullet journal utilizing client-side AES-256-GCM browser encryption and password wrapping keys. |
+| **Liora** | JavaScript, GSAP, FastAPI, PostgreSQL, Docker | Digital invitation platform with guest RSVP, shared event photo galleries, and an isolated administrative dashboard API. |
 | **Full-Stack Blog Platform** | FastAPI, MongoDB, React, Beanie | Async RESTful blogging platform featuring JWT authentication, dynamic follower feeds, categories, and notifications. |
 
 
