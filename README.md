@@ -33,7 +33,7 @@ Hi there. I’m a full-stack developer and a Computer Engineering graduate of Ma
 
 | Project | Tech Stack | Description |
 | :--- | :--- | :--- |
-| **[Liora](https://liora.melisauyar.com)**<br/>[Frontend](https://github.com/melisau/luma-frontend) · [Backend](https://github.com/melisau/luma-backend) | JavaScript, GSAP, FastAPI, PostgreSQL, Docker | Digital invitation platform with a live-preview editor, animated openings, guest RSVP, and event photos collected through a QR code. |
+| **[Liora](https://liora.melisauyar.com)**<br/>[Frontend](https://github.com/melisau/liora-frontend-repo) · [Backend](https://github.com/melisau/liora-backend-repo) | JavaScript, GSAP, FastAPI, PostgreSQL, Docker | Digital invitation platform with a live-preview editor, animated openings, guest RSVP, and event photos collected through a QR code. |
 | **[Budget Buddy](https://budgetbuddy.melisauyar.com)**<br/>[Code](https://github.com/melisau/budget-buddy) | Next.js, Flutter, Supabase, PostgreSQL, Docker | Personal and family finance tracker in three languages, with role-based family sharing, private receipt uploads, CSV import/export, and an AI assistant. |
 | **[Scraply](https://scraply.melisauyar.com)**<br/>[Code](https://github.com/melisau/pin-paper-journal) | Next.js, TypeScript, Flutter, Supabase, Web Crypto API | A Pinterest-inspired bullet journal, encrypted in the browser with AES-256-GCM before upload, with recovery codes, photos, stickers and drawings. |
 | **[Mitzi: Draw & Rescue Cats](https://play.google.com/store/apps/details?id=com.mitzicat.game)**<br/>[Code](https://github.com/melisau/Mitzi) | Unity, C#, Android | 2D mobile cat game, live on Google Play. Draw paths or use on-screen controls, rescue cats, and look after them at home. |
